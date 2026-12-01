@@ -1,0 +1,34 @@
+{
+  "splits": [
+    3518,
+    842,
+    872
+  ],
+  "test_by_class": [
+    445,
+    427
+  ],
+  "threshold": 0.8,
+  "similarityFloor": 0.6111764311790466,
+  "accepted": 808,
+  "rejected": 64,
+  "rejected_wounds": 56,
+  "all_binary": {
+    "tp": 427,
+    "tn": 444,
+    "fp": 1,
+    "fn": 0,
+    "sensitivity": 1.0,
+    "specificity": 0.9977528089887641,
+    "f1": 0.9988304093567252
+  },
+  "accepted_only": {
+    "tp": 371,
+    "tn": 437,
+    "fp": 0,
+    "fn": 0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "f1": 1.0
+  }
+}
